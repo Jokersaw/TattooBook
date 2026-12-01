@@ -1,6 +1,6 @@
 # TattooBook — ЛР №6. Реализация системы
 
-Исходный код Java 21 / Spring Boot 3.4.5 / PostgreSQL 16+ / HTML, CSS, JS. Основание: ТЗ v10, UI v6, PDM v4, BPMN/Sequence v2, документация 220/230/240.
+Исходный код Java 21 / Spring Boot 3.4.5 / PostgreSQL 16+ / HTML, CSS, JS.
 
 ## Приоритеты
 
